@@ -1,0 +1,75 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.keksuccino",
+    "module": "rinku-fabric",
+    "version": "3.0.3-1.20.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "rinku-fabric-3.0.3-1.20.1.jar",
+          "url": "rinku-fabric-3.0.3-1.20.1.jar",
+          "size": 818239,
+          "sha512": "c97dce6a1ee6a372c1c212deba43ee8fdf8ef92b2fcad7f5287cc55342e46cbfb194500debfacd664039acad0b3bc16fbefebd451d3239d62629770290fddd1d",
+          "sha256": "7893c727eb95a2f74dbb79fe18edc693dd269e519068951445f2b6e1a69f535c",
+          "sha1": "6c6b87e44932912702cbcf60f114981033cef56d",
+          "md5": "61328c6b8cb041b8d912cfc203e8081b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "rinku-fabric-3.0.3-1.20.1.jar",
+          "url": "rinku-fabric-3.0.3-1.20.1.jar",
+          "size": 818239,
+          "sha512": "c97dce6a1ee6a372c1c212deba43ee8fdf8ef92b2fcad7f5287cc55342e46cbfb194500debfacd664039acad0b3bc16fbefebd451d3239d62629770290fddd1d",
+          "sha256": "7893c727eb95a2f74dbb79fe18edc693dd269e519068951445f2b6e1a69f535c",
+          "sha1": "6c6b87e44932912702cbcf60f114981033cef56d",
+          "md5": "61328c6b8cb041b8d912cfc203e8081b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "rinku-fabric-3.0.3-1.20.1-sources.jar",
+          "url": "rinku-fabric-3.0.3-1.20.1-sources.jar",
+          "size": 423525,
+          "sha512": "2025583d151578f3a314c6611f8ab5fa4fe9015e79063d0a6b3e29f9ce807e6bef12f03c72ad8f1462d7f3791b8c7519190d56f80e29c2edcbd616e6e4b129f0",
+          "sha256": "f64a81b8a973429aedc70aa99fc59d58dce6c21e61935f774cf38c4eeb015c83",
+          "sha1": "9354cb83ddd204554c2285fa7c949ce973203d10",
+          "md5": "63a52c95ab46b2cf98461f13e8c2276f"
+        }
+      ]
+    }
+  ]
+}
