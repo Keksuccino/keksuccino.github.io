@@ -1,0 +1,75 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.keksuccino",
+    "module": "rinku-neoforge",
+    "version": "3.0.4-26.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "rinku-neoforge-3.0.4-26.3.jar",
+          "url": "rinku-neoforge-3.0.4-26.3.jar",
+          "size": 629350,
+          "sha512": "ec6fd1179137c16781d941c88ef3dd492417cfc25975f5690a12d2680cb36ef6be183ed420908a38fcab5b904be62fac4eeb6bcd24eadd8445f27a75dabfd944",
+          "sha256": "437136977f64aca755ec8287220215088137a924f00d3f859424b256eaa06821",
+          "sha1": "50945f66518764b0bcd1408a2a477378458313c9",
+          "md5": "f9cae52a362cd86a043ad97accc8e0b7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "rinku-neoforge-3.0.4-26.3.jar",
+          "url": "rinku-neoforge-3.0.4-26.3.jar",
+          "size": 629350,
+          "sha512": "ec6fd1179137c16781d941c88ef3dd492417cfc25975f5690a12d2680cb36ef6be183ed420908a38fcab5b904be62fac4eeb6bcd24eadd8445f27a75dabfd944",
+          "sha256": "437136977f64aca755ec8287220215088137a924f00d3f859424b256eaa06821",
+          "sha1": "50945f66518764b0bcd1408a2a477378458313c9",
+          "md5": "f9cae52a362cd86a043ad97accc8e0b7"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "rinku-neoforge-3.0.4-26.3-sources.jar",
+          "url": "rinku-neoforge-3.0.4-26.3-sources.jar",
+          "size": 416011,
+          "sha512": "a5a90feee1bc840817e60898468b3da249890acec0e0f66fc68c1d61e6b79d2686bee1ed6189c270e43acbad269aa65660c66be91bbf9bd8beba73edf0b749c1",
+          "sha256": "182721662ba77e562396b4790c0290a24cc7bafde1e529df221790264203f961",
+          "sha1": "95f455b2d90219da359cc632dced69472566d345",
+          "md5": "cddf4fb5a05d86cfecdb912e7361823a"
+        }
+      ]
+    }
+  ]
+}
