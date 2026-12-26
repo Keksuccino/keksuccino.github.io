@@ -1,0 +1,75 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.keksuccino",
+    "module": "rinku-forge",
+    "version": "3.0.7-1.19.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "rinku-forge-3.0.7-1.19.2.jar",
+          "url": "rinku-forge-3.0.7-1.19.2.jar",
+          "size": 848101,
+          "sha512": "b3723b0ed12a750e65d3e83be3a80aedbfb32d7df0cb6035b48e0581c3361278c973654c5a1834a22699849afbcee94ad7ff077893f943fc6897b2cde19af456",
+          "sha256": "b14efb74d09dcfa53770fda1040f2db0487071fec6f4d3a83f0c0716e4ebd662",
+          "sha1": "6668e3d6a44607fa021980ef0f87597c2bab5fe6",
+          "md5": "536ff3ca6be4dc13d19970bb8150a79f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "rinku-forge-3.0.7-1.19.2.jar",
+          "url": "rinku-forge-3.0.7-1.19.2.jar",
+          "size": 848101,
+          "sha512": "b3723b0ed12a750e65d3e83be3a80aedbfb32d7df0cb6035b48e0581c3361278c973654c5a1834a22699849afbcee94ad7ff077893f943fc6897b2cde19af456",
+          "sha256": "b14efb74d09dcfa53770fda1040f2db0487071fec6f4d3a83f0c0716e4ebd662",
+          "sha1": "6668e3d6a44607fa021980ef0f87597c2bab5fe6",
+          "md5": "536ff3ca6be4dc13d19970bb8150a79f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "rinku-forge-3.0.7-1.19.2-sources.jar",
+          "url": "rinku-forge-3.0.7-1.19.2-sources.jar",
+          "size": 430018,
+          "sha512": "88cb546b9642974cb7841b1bd57cbdcfd911c4845e738e580fa2e0eff60e64b236b984b336b340fce6830287f1a214169a0a65ab5a24e89fc108b5c6be47ad0a",
+          "sha256": "6791983c894bbd8f15145d9b80179b8a0b50d7d09929eb91b27ca23af3dff356",
+          "sha1": "4ee5ba5d718206bc30aa6390c7eebaa901c133d1",
+          "md5": "1fd9f43f60a75eaf5e39c140502563f9"
+        }
+      ]
+    }
+  ]
+}
